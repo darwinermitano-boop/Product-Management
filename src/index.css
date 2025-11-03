@@ -1,0 +1,191 @@
+/* === BLACK & WHITE AESTHETIC THEME === */
+
+body {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  background-color: #f8f8f8;
+  color: #111;
+  margin: 0;
+  padding: 0;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #000 !important;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.navbar-brand {
+  color: #fff !important;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+.nav-link {
+  color: #fff !important;
+  margin-right: 1rem;
+  transition: color 0.2s ease-in-out;
+}
+.nav-link:hover {
+  color: #ccc !important;
+  text-decoration: underline;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+}
+
+/* HEADINGS */
+h1, h2, h3, h4 {
+  font-weight: 600;
+  color: #000;
+}
+
+/* CARDS */
+.card {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.card-title {
+  font-weight: 600;
+  color: #000;
+}
+.card-text {
+  color: #333;
+  font-size: 0.95rem;
+}
+
+/* BUTTONS */
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  text-transform: capitalize;
+}
+.btn-primary {
+  background-color: #000;
+  border: 1px solid #000;
+  color: #fff;
+}
+.btn-primary:hover {
+  background-color: #333;
+}
+.btn-success {
+  background-color: #222;
+  border: 1px solid #000;
+  color: #fff;
+}
+.btn-success:hover {
+  background-color: #000;
+}
+.btn-danger {
+  background-color: #fff;
+  border: 1px solid #000;
+  color: #000;
+}
+.btn-danger:hover {
+  background-color: #000;
+  color: #fff;
+}
+.btn-outline-dark {
+  border: 1px solid #000;
+  color: #000;
+}
+.btn-outline-dark:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+/* FORM */
+form label {
+  font-weight: 500;
+  color: #000;
+}
+.form-control, .form-select {
+  border-radius: 8px;
+  border: 1px solid #000;
+  background-color: #fff;
+  color: #000;
+}
+.form-control:focus, .form-select:focus {
+  border-color: #333;
+  box-shadow: none;
+}
+
+/* TABLE */
+.table {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.table th {
+  background-color: #000;
+  color: #fff;
+  font-weight: 500;
+}
+.table td {
+  color: #111;
+  vertical-align: middle;
+}
+
+/* ALERT / TOTAL BOX */
+.alert-info {
+  background-color: #fff;
+  border: 1px solid #000;
+  color: #000;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+/* LOW STOCK HIGHLIGHT */
+.border-danger {
+  border: 2px solid #000 !important;
+}
+
+/* SELECT DROPDOWN */
+.form-select {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+}
+
+/* FOOTER / CARD FOOTER */
+.card-footer {
+  background-color: transparent;
+  border-top: none;
+}
+
+/* LINK STYLING */
+a {
+  color: #000;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* HOVER EFFECTS */
+select:hover, input:hover, textarea:hover {
+  border-color: #555;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.card, form, table {
+  animation: fadeIn 0.3s ease-in;
+}

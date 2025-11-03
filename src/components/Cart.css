@@ -1,0 +1,26 @@
+/* Cart Page */
+.cart-table {
+  border: 1px solid #000;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+.cart-item {
+  transition: background-color 0.2s ease;
+}
+.cart-item:hover {
+  background-color: #f3f3f3;
+}
+
+.cart-actions button {
+  margin: 0 4px;
+}
+
+.cart-total {
+  background-color: #fff;
+  border: 1px solid #000;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 10px;
+  text-align: center;
+}

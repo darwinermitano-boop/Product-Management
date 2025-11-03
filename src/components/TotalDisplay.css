@@ -1,0 +1,16 @@
+/* Total Display */
+.total-box {
+  border: 1px solid #000;
+  border-radius: 10px;
+  padding: 15px;
+  background-color: #fff;
+  text-align: center;
+  font-weight: 600;
+}
+.total-label {
+  color: #000;
+}
+.total-value {
+  font-size: 1.2rem;
+  color: #111;
+}

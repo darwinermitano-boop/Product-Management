@@ -1,0 +1,25 @@
+/* App - Global Layout */
+.container {
+  max-width: 1100px;
+  padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #000 !important;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+}
+.navbar-brand {
+  color: #fff !important;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+.nav-link {
+  color: #fff !important;
+  margin-right: 1rem;
+}
+.nav-link:hover {
+  text-decoration: underline;
+  color: #ccc !important;
+}

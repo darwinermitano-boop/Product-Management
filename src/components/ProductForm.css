@@ -1,0 +1,27 @@
+/* Add Product Form */
+.product-form {
+  background-color: #fff;
+  border: 1px solid #000;
+  border-radius: 10px;
+  padding: 20px;
+}
+.product-form label {
+  font-weight: 500;
+  color: #000;
+}
+.product-form input,
+.product-form textarea,
+.product-form select {
+  border: 1px solid #000;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #000;
+}
+.product-form input:focus,
+.product-form textarea:focus {
+  border-color: #333;
+  box-shadow: none;
+}
+.product-form button {
+  margin-top: 10px;
+}
