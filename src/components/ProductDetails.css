@@ -1,4 +1,4 @@
-/* Product Details */
+/* For Product Details */
 .details-card {
   background-color: #fff;
   border: 1px solid #000;
@@ -17,10 +17,12 @@
   color: #000;
   font-weight: 600;
 }
+
 .details-content p {
   color: #333;
   line-height: 1.5;
 }
+
 .details-actions {
   text-align: center;
   margin-top: 20px;
